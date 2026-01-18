@@ -30,7 +30,11 @@ import { DataviewInit } from "ui/markdown";
 import { inlinePlugin } from "./ui/lp-render";
 import { Extension } from "@codemirror/state";
 
+import { initI18n } from "./lang/i18n";
+
 export default class DataviewPlugin extends Plugin {
+    i18n: any;
+    t: (key: string, params?: any) => string;
     /** Plugin-wide default settings. */
     public settings: DataviewSettings;
 
@@ -43,6 +47,8 @@ export default class DataviewPlugin extends Plugin {
     private cmExtension: Extension[];
 
     async onload() {
+        this.i18n = initI18n(this);
+        this.t = this.i18n.t.bind(this.i18n);
         // Settings initialization; write defaults first time around.
         this.settings = Object.assign(DEFAULT_SETTINGS, (await this.loadData()) ?? {});
         this.addSettingTab(new GeneralSettingsTab(this.app, this));
@@ -333,8 +339,8 @@ class GeneralSettingsTab extends PluginSettingTab {
         this.containerEl.empty();
 
         new Setting(this.containerEl)
-            .setName("Enable inline queries")
-            .setDesc("Enable or disable executing regular inline Dataview queries.")
+            .setName(this.plugin.t("Enable inline queries"))
+            .setDesc(this.plugin.t("Enable or disable executing regular inline Dataview queries."))
             .addToggle(toggle =>
                 toggle
                     .setValue(this.plugin.settings.enableInlineDataview)
@@ -342,8 +348,8 @@ class GeneralSettingsTab extends PluginSettingTab {
             );
 
         new Setting(this.containerEl)
-            .setName("Enable JavaScript queries")
-            .setDesc("Enable or disable executing DataviewJS queries.")
+            .setName(this.plugin.t("Enable JavaScript queries"))
+            .setDesc(this.plugin.t("Enable or disable executing DataviewJS queries."))
             .addToggle(toggle =>
                 toggle
                     .setValue(this.plugin.settings.enableDataviewJs)
@@ -351,9 +357,11 @@ class GeneralSettingsTab extends PluginSettingTab {
             );
 
         new Setting(this.containerEl)
-            .setName("Enable inline JavaScript queries")
+            .setName(this.plugin.t("Enable inline JavaScript queries"))
             .setDesc(
-                "Enable or disable executing inline DataviewJS queries. Requires that DataviewJS queries are enabled."
+                this.plugin.t(
+                    "Enable or disable executing inline DataviewJS queries. Requires that DataviewJS queries are enabled."
+                )
             )
             .addToggle(toggle =>
                 toggle
@@ -362,8 +370,10 @@ class GeneralSettingsTab extends PluginSettingTab {
             );
 
         new Setting(this.containerEl)
-            .setName("Enable inline field highlighting in reading view")
-            .setDesc("Enables or disables visual highlighting / pretty rendering for inline fields in reading view.")
+            .setName(this.plugin.t("Enable inline field highlighting in reading view"))
+            .setDesc(this.plugin.t(
+            "Enables or disables visual highlighting / pretty rendering for inline fields in reading view."
+        ))
             .addToggle(toggle =>
                 toggle
                     .setValue(this.plugin.settings.prettyRenderInlineFields)
@@ -371,8 +381,10 @@ class GeneralSettingsTab extends PluginSettingTab {
             );
 
         new Setting(this.containerEl)
-            .setName("Enable inline field highlighting in Live Preview")
-            .setDesc("Enables or disables visual highlighting / pretty rendering for inline fields in Live Preview.")
+            .setName(this.plugin.t("Enable inline field highlighting in Live Preview"))
+            .setDesc(this.plugin.t(
+            "Enables or disables visual highlighting / pretty rendering for inline fields in Live Preview."
+        ))
             .addToggle(toggle =>
                 toggle.setValue(this.plugin.settings.prettyRenderInlineFieldsInLivePreview).onChange(async value => {
                     await this.plugin.updateSettings({ prettyRenderInlineFieldsInLivePreview: value });
@@ -380,12 +392,14 @@ class GeneralSettingsTab extends PluginSettingTab {
                 })
             );
 
-        new Setting(this.containerEl).setName("Codeblocks").setHeading();
+        new Setting(this.containerEl).setName(this.plugin.t("Codeblocks")).setHeading();
 
         new Setting(this.containerEl)
-            .setName("DataviewJS keyword")
+            .setName(this.plugin.t("DataviewJS keyword"))
             .setDesc(
-                "Keyword for DataviewJS blocks. Defaults to 'dataviewjs'. Reload required for changes to take effect."
+                this.plugin.t(
+                    "Keyword for DataviewJS blocks. Defaults to 'dataviewjs'. Reload required for changes to take effect."
+                )
             )
             .addText(text =>
                 text
@@ -400,8 +414,10 @@ class GeneralSettingsTab extends PluginSettingTab {
             );
 
         new Setting(this.containerEl)
-            .setName("Inline query prefix")
-            .setDesc("The prefix to inline queries (to mark them as Dataview queries). Defaults to '='.")
+            .setName(this.plugin.t("Inline query prefix"))
+            .setDesc(this.plugin.t(
+            "The prefix to inline queries (to mark them as Dataview queries). Defaults to '='."
+        ))
             .addText(text =>
                 text
                     .setPlaceholder("=")
@@ -414,8 +430,10 @@ class GeneralSettingsTab extends PluginSettingTab {
             );
 
         new Setting(this.containerEl)
-            .setName("JavaScript inline query prefix")
-            .setDesc("The prefix to JavaScript inline queries (to mark them as DataviewJS queries). Defaults to '$='.")
+            .setName(this.plugin.t("JavaScript inline query prefix"))
+            .setDesc(this.plugin.t(
+            "The prefix to JavaScript inline queries (to mark them as DataviewJS queries). Defaults to '$='."
+        ))
             .addText(text =>
                 text
                     .setPlaceholder("$=")
@@ -428,19 +446,23 @@ class GeneralSettingsTab extends PluginSettingTab {
             );
 
         new Setting(this.containerEl)
-            .setName("Code block inline queries")
-            .setDesc("If enabled, inline queries will also be evaluated inside full code blocks.")
+            .setName(this.plugin.t("Code block inline queries"))
+            .setDesc(this.plugin.t(
+            "If enabled, inline queries will also be evaluated inside full code blocks."
+        ))
             .addToggle(toggle =>
                 toggle
                     .setValue(this.plugin.settings.inlineQueriesInCodeblocks)
                     .onChange(async value => await this.plugin.updateSettings({ inlineQueriesInCodeblocks: value }))
             );
 
-        new Setting(this.containerEl).setName("View").setHeading();
+        new Setting(this.containerEl).setName(this.plugin.t("View")).setHeading();
 
         new Setting(this.containerEl)
-            .setName("Display result count")
-            .setDesc("If toggled off, the small number in the result header of TASK and TABLE queries will be hidden.")
+            .setName(this.plugin.t("Display result count"))
+            .setDesc(this.plugin.t(
+            "If toggled off, the small number in the result header of TASK and TABLE queries will be hidden."
+        ))
             .addToggle(toggle =>
                 toggle.setValue(this.plugin.settings.showResultCount).onChange(async value => {
                     await this.plugin.updateSettings({ showResultCount: value });
@@ -449,8 +471,8 @@ class GeneralSettingsTab extends PluginSettingTab {
             );
 
         new Setting(this.containerEl)
-            .setName("Warn on empty result")
-            .setDesc("If set, queries which return 0 results will render a warning message.")
+            .setName(this.plugin.t("Warn on empty result"))
+            .setDesc(this.plugin.t("If set, queries which return 0 results will render a warning message."))
             .addToggle(toggle =>
                 toggle.setValue(this.plugin.settings.warnOnEmptyResult).onChange(async value => {
                     await this.plugin.updateSettings({ warnOnEmptyResult: value });
@@ -459,8 +481,10 @@ class GeneralSettingsTab extends PluginSettingTab {
             );
 
         new Setting(this.containerEl)
-            .setName("Render null as")
-            .setDesc("What null/non-existent should show up as in tables, by default. This supports Markdown notation.")
+            .setName(this.plugin.t("Render null as"))
+            .setDesc(this.plugin.t(
+            "What null/non-existent should show up as in tables, by default. This supports Markdown notation."
+        ))
             .addText(text =>
                 text
                     .setPlaceholder("-")
@@ -472,10 +496,11 @@ class GeneralSettingsTab extends PluginSettingTab {
             );
 
         new Setting(this.containerEl)
-            .setName("Automatic view refreshing")
+            .setName(this.plugin.t("Automatic view refreshing"))
             .setDesc(
-                "If enabled, views will automatically refresh when files in your vault change; this can negatively affect" +
-                    " some functionality like embeds in views, so turn it off if such functionality is not working."
+                this.plugin.t(
+                    "If enabled, views will automatically refresh when files in your vault change; this can negatively affect some functionality like embeds in views, so turn it off if such functionality is not working."
+                )
             )
             .addToggle(toggle =>
                 toggle.setValue(this.plugin.settings.refreshEnabled).onChange(async value => {
@@ -485,8 +510,10 @@ class GeneralSettingsTab extends PluginSettingTab {
             );
 
         new Setting(this.containerEl)
-            .setName("Refresh interval")
-            .setDesc("How long to wait (in milliseconds) for files to stop changing before updating views.")
+            .setName(this.plugin.t("Refresh interval"))
+            .setDesc(this.plugin.t(
+            "How long to wait (in milliseconds) for files to stop changing before updating views."
+        ))
             .addText(text =>
                 text
                     .setPlaceholder("500")
@@ -500,7 +527,7 @@ class GeneralSettingsTab extends PluginSettingTab {
             );
 
         let dformat = new Setting(this.containerEl)
-            .setName("Date format")
+            .setName(this.plugin.t("Date format"))
             .setDesc(
                 "The default date format (see Luxon date format options)." +
                     " Currently: " +
@@ -523,7 +550,7 @@ class GeneralSettingsTab extends PluginSettingTab {
             );
 
         let dtformat = new Setting(this.containerEl)
-            .setName("Date + time format")
+            .setName(this.plugin.t("Date + time format"))
             .setDesc(
                 "The default date and time format (see Luxon date format options)." +
                     " Currently: " +
@@ -545,16 +572,18 @@ class GeneralSettingsTab extends PluginSettingTab {
                     })
             );
 
-        new Setting(this.containerEl).setName("Tables").setHeading();
+        new Setting(this.containerEl).setName(this.plugin.t("Tables")).setHeading();
 
         new Setting(this.containerEl)
-            .setName("Primary column name")
+            .setName(this.plugin.t("Primary column name"))
             .setDesc(
-                "The name of the default ID column in tables; this is the auto-generated first column that links to the source file."
+                this.plugin.t(
+                    "The name of the default ID column in tables; this is the auto-generated first column that links to the source file."
+                )
             )
             .addText(text =>
                 text
-                    .setPlaceholder("File")
+                    .setPlaceholder(this.plugin.t("File"))
                     .setValue(this.plugin.settings.tableIdColumnName)
                     .onChange(async value => {
                         await this.plugin.updateSettings({ tableIdColumnName: value });
@@ -563,14 +592,15 @@ class GeneralSettingsTab extends PluginSettingTab {
             );
 
         new Setting(this.containerEl)
-            .setName("Grouped column name")
+            .setName(this.plugin.t("Grouped column name"))
             .setDesc(
-                "The name of the default ID column in tables, when the table is on grouped data; this is the auto-generated first column" +
-                    "that links to the source file/group."
+                this.plugin.t(
+                    "The name of the default ID column in tables, when the table is on grouped data; this is the auto-generated first columnthat links to the source file/group."
+                )
             )
             .addText(text =>
                 text
-                    .setPlaceholder("Group")
+                    .setPlaceholder(this.plugin.t("Group"))
                     .setValue(this.plugin.settings.tableGroupColumnName)
                     .onChange(async value => {
                         await this.plugin.updateSettings({ tableGroupColumnName: value });
@@ -578,22 +608,26 @@ class GeneralSettingsTab extends PluginSettingTab {
                     })
             );
 
-        new Setting(this.containerEl).setName("Tasks").setHeading();
+        new Setting(this.containerEl).setName(this.plugin.t("Tasks")).setHeading();
 
         let taskCompletionSubsettingsEnabled = this.plugin.settings.taskCompletionTracking;
         let taskCompletionInlineSubsettingsEnabled =
             taskCompletionSubsettingsEnabled && !this.plugin.settings.taskCompletionUseEmojiShorthand;
 
         new Setting(this.containerEl)
-            .setName("Automatic task completion tracking")
+            .setName(this.plugin.t("Automatic task completion tracking"))
             .setDesc(
                 createFragment(el => {
                     el.appendText(
-                        "If enabled, Dataview will automatically append tasks with their completion date when they are checked in Dataview views."
+                        this.plugin.t(
+                            "If enabled, Dataview will automatically append tasks with their completion date when they are checked in Dataview views."
+                        )
                     );
                     el.createEl("br");
                     el.appendText(
-                        "Example with default field name and date format: - [x] my task [completion:: 2022-01-01]"
+                        this.plugin.t(
+                            "Example with default field name and date format: - [x] my task [completion:: 2022-01-01]"
+                        )
                     );
                 })
             )
@@ -606,23 +640,27 @@ class GeneralSettingsTab extends PluginSettingTab {
             );
 
         let taskEmojiShorthand = new Setting(this.containerEl)
-            .setName("Use emoji shorthand for completion")
+            .setName(this.plugin.t("Use emoji shorthand for completion"))
             .setDisabled(!taskCompletionSubsettingsEnabled);
         if (taskCompletionSubsettingsEnabled)
             taskEmojiShorthand
                 .setDesc(
                     createFragment(el => {
                         el.appendText(
-                            'If enabled, will use emoji shorthand instead of inline field formatting to fill out implicit task field "completion".'
+                            this.plugin.t(
+                                "If enabled, will use emoji shorthand instead of inline field formatting to fill out implicit task field \"completion\"."
+                            )
                         );
                         el.createEl("br");
-                        el.appendText("Example: - [x] my task ✅ 2022-01-01");
+                        el.appendText(this.plugin.t("Example: - [x] my task ✅ 2022-01-01"));
                         el.createEl("br");
                         el.appendText(
-                            "Disable this to customize the completion date format or field name, or to use Dataview inline field formatting."
+                            this.plugin.t(
+                                "Disable this to customize the completion date format or field name, or to use Dataview inline field formatting."
+                            )
                         );
                         el.createEl("br");
-                        el.appendText('Only available when "automatic task completion tracking" is enabled.');
+                        el.appendText(this.plugin.t("Only available when \"automatic task completion tracking\" is enabled."));
                     })
                 )
                 .addToggle(toggle =>
@@ -632,21 +670,25 @@ class GeneralSettingsTab extends PluginSettingTab {
                         this.display();
                     })
                 );
-        else taskEmojiShorthand.setDesc('Only available when "automatic task completion tracking" is enabled.');
+        else taskEmojiShorthand.setDesc(this.plugin.t("Only available when \"automatic task completion tracking\" is enabled."));
 
         let taskFieldName = new Setting(this.containerEl)
-            .setName("Completion field name")
+            .setName(this.plugin.t("Completion field name"))
             .setDisabled(!taskCompletionInlineSubsettingsEnabled);
         if (taskCompletionInlineSubsettingsEnabled)
             taskFieldName
                 .setDesc(
                     createFragment(el => {
                         el.appendText(
-                            "Text used as inline field key for task completion date when toggling a task's checkbox in a Dataview view."
+                            this.plugin.t(
+                                "Text used as inline field key for task completion date when toggling a task's checkbox in a Dataview view."
+                            )
                         );
                         el.createEl("br");
                         el.appendText(
-                            'Only available when "automatic task completion tracking" is enabled and "use emoji shorthand for completion" is disabled.'
+                            this.plugin.t(
+                                "Only available when \"automatic task completion tracking\" is enabled and \"use emoji shorthand for completion\" is disabled."
+                            )
                         );
                     })
                 )
@@ -657,11 +699,13 @@ class GeneralSettingsTab extends PluginSettingTab {
                 );
         else
             taskFieldName.setDesc(
-                'Only available when "automatic task completion tracking" is enabled and "use emoji shorthand for completion" is disabled.'
+                this.plugin.t(
+                    "Only available when \"automatic task completion tracking\" is enabled and \"use emoji shorthand for completion\" is disabled."
+                )
             );
 
         let taskDtFormat = new Setting(this.containerEl)
-            .setName("Completion date format")
+            .setName(this.plugin.t("Completion date format"))
             .setDisabled(!taskCompletionInlineSubsettingsEnabled);
         if (taskCompletionInlineSubsettingsEnabled) {
             let descTextLines = [
@@ -707,13 +751,17 @@ class GeneralSettingsTab extends PluginSettingTab {
                 );
         } else {
             taskDtFormat.setDesc(
-                'Only available when "automatic task completion tracking" is enabled and "use emoji shorthand for completion" is disabled.'
+                this.plugin.t(
+                    "Only available when \"automatic task completion tracking\" is enabled and \"use emoji shorthand for completion\" is disabled."
+                )
             );
         }
         new Setting(this.containerEl)
-            .setName("Recursive sub-task completion")
+            .setName(this.plugin.t("Recursive sub-task completion"))
             // I gotta word this better :/
-            .setDesc("If enabled, completing a task in a Dataview will automatically complete its subtasks too.")
+            .setDesc(this.plugin.t(
+            "If enabled, completing a task in a Dataview will automatically complete its subtasks too."
+        ))
             .addToggle(toggle =>
                 toggle
                     .setValue(this.plugin.settings.recursiveSubTaskCompletion)
