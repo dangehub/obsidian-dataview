@@ -146,7 +146,7 @@ export async function renderValue(
             container.appendText(`<unknown widget '${field.$widget}>`);
         }
     } else if (Values.isFunction(field)) {
-        container.appendText("<function>");
+        container.appendText(this.t("<function>"));
     } else if (Values.isArray(field) || DataArray.isDataArray(field)) {
         if (expandList) {
             let list = container.createEl("ul", {
@@ -173,7 +173,7 @@ export async function renderValue(
             }
         } else {
             if (field.length == 0) {
-                container.appendText("<empty list>");
+                container.appendText(this.t("<empty list>"));
                 return;
             }
 
@@ -224,7 +224,7 @@ export async function renderValue(
             }
         } else {
             if (Object.keys(field).length == 0) {
-                container.appendText("<empty object>");
+                container.appendText(this.t("<empty object>"));
                 return;
             }
 
