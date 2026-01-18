@@ -1,0 +1,333 @@
+Processing 70 files... 
+__I18N_LOG__{"file":"src/index.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/settings.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/main.ts","stats":{"replaced":57,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":["Enable inline queries","Enable JavaScript queries","Enable inline JavaScript queries","Enable inline field highlighting in reading view","Enable inline field highlighting in Live Preview","Codeblocks","DataviewJS keyword","Inline query prefix","JavaScript inline query prefix","Code block inline queries","View","Display result count","Warn on empty result","Render null as","Automatic view refreshing","Refresh interval","Date format","Date + time format","Tables","Primary column name","Grouped column name","Tasks","Automatic task completion tracking","Use emoji shorthand for completion","Completion field name","Completion date format","Recursive sub-task completion","Enable or disable executing regular inline Dataview queries.","Enable or disable executing DataviewJS queries.","Enable or disable executing inline DataviewJS queries. Requires that DataviewJS queries are enabled.","Enables or disables visual highlighting / pretty rendering for inline fields in reading view.","Enables or disables visual highlighting / pretty rendering for inline fields in Live Preview.","Keyword for DataviewJS blocks. Defaults to 'dataviewjs'. Reload required for changes to take effect.","The prefix to inline queries (to mark them as Dataview queries). Defaults to '='.","The prefix to JavaScript inline queries (to mark them as DataviewJS queries). Defaults to '$='.","If enabled, inline queries will also be evaluated inside full code blocks.","If toggled off, the small number in the result header of TASK and TABLE queries will be hidden.","If set, queries which return 0 results will render a warning message.","What null/non-existent should show up as in tables, by default. This supports Markdown notation.","If enabled, views will automatically refresh when files in your vault change; this can negatively affect some functionality like embeds in views, so turn it off if such functionality is not working.","How long to wait (in milliseconds) for files to stop changing before updating views.","The name of the default ID column in tables; this is the auto-generated first column that links to the source file.","The name of the default ID column in tables, when the table is on grouped data; this is the auto-generated first columnthat links to the source file/group.","Only available when \"automatic task completion tracking\" is enabled.","Only available when \"automatic task completion tracking\" is enabled and \"use emoji shorthand for completion\" is disabled.","If enabled, completing a task in a Dataview will automatically complete its subtasks too.","File","Group","If enabled, Dataview will automatically append tasks with their completion date when they are checked in Dataview views.","Example with default field name and date format: - [x] my task [completion:: 2022-01-01]","If enabled, will use emoji shorthand instead of inline field formatting to fill out implicit task field \"completion\".","Example: - [x] my task ✅ 2022-01-01","Disable this to customize the completion date format or field name, or to use Dataview inline field formatting.","Text used as inline field key for task completion date when toggling a task's checkbox in a Dataview view."]}
+__I18N_LOG__{"file":"src/api/data-array.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/api/extensions.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/api/inline-api.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/api/plugin-api.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/data-import/common.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/data-import/csv.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/data-import/inline-field.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/api/result.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/data-import/markdown-file.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/data-import/persister.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/data-model/markdown.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/data-model/value.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/data-model/transferable.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/data-index/index.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/data-index/resolver.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/data-index/source.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/expression/binaryop.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/expression/field.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/expression/parse.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/expression/functions.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/expression/context.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/query/engine.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/query/parse.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/query/query.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/lang/i18n.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/common.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/typings/workers.d.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/typings/obsidian-ex.d.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/ui/refreshable-view.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/ui/lp-render.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/ui/render.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":["<function>","<empty list>","<empty object>"]}
+__I18N_LOG__{"file":"src/util/hash.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+[41m[37m ERR [39m[49msrc/ui/markdown.tsx Transformation error (Unexpected token, expected "," (69:17))
+SyntaxError: Unexpected token, expected "," (69:17)
+    at toParseError (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parse-error.ts:95:45)
+    at TypeScriptParserMixin.raise (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/tokenizer/index.ts:1504:19)
+    at TypeScriptParserMixin.unexpected (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/tokenizer/index.ts:1544:16)
+    at TypeScriptParserMixin.expect (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/util.ts:157:12)
+    at TypeScriptParserMixin.tsParseDelimitedListWorker (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:546:16)
+    at TypeScriptParserMixin.tsParseDelimitedList (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:499:14)
+    at TypeScriptParserMixin.tsParseBracketedList (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:575:27)
+    at TypeScriptParserMixin.tsParseTypeParameters (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:828:26)
+    at fn (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3757:31)
+    at TypeScriptParserMixin.tryParse (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/util.ts:174:20)
+    at TypeScriptParserMixin.parseMaybeAssign (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3755:26)
+    at TypeScriptParserMixin.parseExpressionBase (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:226:23)
+    at callback (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:217:39)
+    at TypeScriptParserMixin.allowInAnd (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3189:16)
+    at TypeScriptParserMixin.parseExpression (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:217:17)
+    at TypeScriptParserMixin.parseReturnStatement (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1115:28)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:543:21)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3219:20)
+    at TypeScriptParserMixin.parseStatementLike (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:482:17)
+    at TypeScriptParserMixin.parseStatementListItem (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:431:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1444:16)
+    at TypeScriptParserMixin.parseBlockBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1417:10)
+    at TypeScriptParserMixin.parseBlock (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1385:10)
+    at TypeScriptParserMixin.parseFunctionBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:2618:24)
+    at TypeScriptParserMixin.parseFunctionBodyAndFinish (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:2587:10)
+    at TypeScriptParserMixin.parseFunctionBodyAndFinish (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:2609:20)
+    at callback (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1695:12)
+    at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3168:14)
+    at TypeScriptParserMixin.parseFunction (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1693:10)
+    at TypeScriptParserMixin.parseFunctionStatement (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1080:17)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:525:21)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3219:20)
+    at TypeScriptParserMixin.parseStatementLike (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:482:17)
+    at TypeScriptParserMixin.parseStatementListItem (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:431:17)
+    at TypeScriptParserMixin.parseExportDeclaration (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:2635:17)
+    at TypeScriptParserMixin.parseExportDeclaration (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3446:15)
+    at TypeScriptParserMixin.maybeParseExportDeclaration (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:2551:31)
+    at TypeScriptParserMixin.parseExport (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:2432:29)
+    at TypeScriptParserMixin.parseExport (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3045:22)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:649:25)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3219:20)
+    at TypeScriptParserMixin.parseStatementLike (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:482:17)
+    at TypeScriptParserMixin.parseModuleItem (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:419:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1443:16)
+    at TypeScriptParserMixin.parseBlockBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1417:10)
+    at TypeScriptParserMixin.parseProgram (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:229:10)
+    at TypeScriptParserMixin.parseTopLevel (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:203:25)
+    at TypeScriptParserMixin.parse (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/index.ts:83:25)
+    at TypeScriptParserMixin.parse (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:4333:20)
+    at Object.parse (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/index.ts:86:38)
+__I18N_LOG__{"file":"src/util/media.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/util/locale.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/util/normalize.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/data-import/web-worker/import-impl.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/data-import/web-worker/import-entry.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/data-import/web-worker/import-manager.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/data-model/serialized/markdown.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/data/index-map.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/api/data-array.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/data/values.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/function/aggregation.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/data/transferable.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/function/constructors.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/function/coerce.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/function/meta.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/function/functions.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/function/eval.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/function/string.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/markdown/parse.file.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/parse/parse.expression.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/function/vectorization.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/parse/parse.inline.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/parse/parse.query.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/util/normalize.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/test/util/paths.test.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/ui/export/markdown.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+__I18N_LOG__{"file":"src/ui/views/inline-field-live-preview.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+[41m[37m ERR [39m[49msrc/ui/views/inline-field.tsx Transformation error (Unexpected token, expected "," (85:28))
+SyntaxError: Unexpected token, expected "," (85:28)
+    at toParseError (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parse-error.ts:95:45)
+    at TypeScriptParserMixin.raise (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/tokenizer/index.ts:1504:19)
+    at TypeScriptParserMixin.unexpected (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/tokenizer/index.ts:1544:16)
+    at TypeScriptParserMixin.expect (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/util.ts:157:12)
+    at TypeScriptParserMixin.tsParseDelimitedListWorker (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:546:16)
+    at TypeScriptParserMixin.tsParseDelimitedList (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:499:14)
+    at TypeScriptParserMixin.tsParseBracketedList (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:575:27)
+    at TypeScriptParserMixin.tsParseTypeParameters (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:828:26)
+    at fn (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3757:31)
+    at TypeScriptParserMixin.tryParse (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/util.ts:174:20)
+    at TypeScriptParserMixin.parseMaybeAssign (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3755:26)
+    at callback (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:257:12)
+    at TypeScriptParserMixin.allowInAnd (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3194:12)
+    at TypeScriptParserMixin.parseMaybeAssignAllowIn (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:256:17)
+    at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3308:17)
+    at TypeScriptParserMixin.parseExprListItem (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:2790:18)
+    at TypeScriptParserMixin.parseCallExpressionArguments (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:1042:14)
+    at TypeScriptParserMixin.parseCoverCallAndAsyncArrowHead (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:922:29)
+    at TypeScriptParserMixin.parseSubscript (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:804:19)
+    at TypeScriptParserMixin.parseSubscript (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:2808:20)
+    at TypeScriptParserMixin.parseSubscripts (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:763:19)
+    at TypeScriptParserMixin.parseExprSubscripts (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:748:17)
+    at TypeScriptParserMixin.parseUpdate (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:721:21)
+    at TypeScriptParserMixin.parseMaybeUnary (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:683:23)
+    at TypeScriptParserMixin.parseMaybeUnary (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3872:20)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:417:14)
+    at TypeScriptParserMixin.parseExprOps (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:429:23)
+    at TypeScriptParserMixin.parseMaybeConditional (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:384:23)
+    at TypeScriptParserMixin.parseMaybeAssign (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:301:21)
+    at TypeScriptParserMixin.parseMaybeAssign (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3743:22)
+    at TypeScriptParserMixin.parseExpressionBase (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:226:23)
+    at callback (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:217:39)
+    at TypeScriptParserMixin.allowInAnd (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3189:16)
+    at TypeScriptParserMixin.parseExpression (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:217:17)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:688:23)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3219:20)
+    at TypeScriptParserMixin.parseStatementLike (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:482:17)
+    at TypeScriptParserMixin.parseStatementListItem (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:431:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1444:16)
+    at TypeScriptParserMixin.parseBlockBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1417:10)
+    at TypeScriptParserMixin.parseBlock (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1385:10)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:622:21)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3219:20)
+    at TypeScriptParserMixin.parseStatementLike (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:482:17)
+    at TypeScriptParserMixin.parseStatement (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:462:17)
+    at callback (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1500:14)
+    at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3168:14)
+    at TypeScriptParserMixin.parseFor (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1498:12)
+    at TypeScriptParserMixin.parseForStatement (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1022:21)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:512:21)
+__I18N_LOG__{"file":"src/ui/views/calendar-view.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+[41m[37m ERR [39m[49msrc/ui/views/list-view.tsx Transformation error (Unexpected token, expected "," (20:12))
+SyntaxError: Unexpected token, expected "," (20:12)
+    at toParseError (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parse-error.ts:95:45)
+    at TypeScriptParserMixin.raise (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/tokenizer/index.ts:1504:19)
+    at TypeScriptParserMixin.unexpected (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/tokenizer/index.ts:1544:16)
+    at TypeScriptParserMixin.expect (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/util.ts:157:12)
+    at TypeScriptParserMixin.tsParseDelimitedListWorker (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:546:16)
+    at TypeScriptParserMixin.tsParseDelimitedList (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:499:14)
+    at TypeScriptParserMixin.tsParseBracketedList (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:575:27)
+    at TypeScriptParserMixin.tsParseTypeParameters (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:828:26)
+    at fn (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3757:31)
+    at TypeScriptParserMixin.tryParse (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/util.ts:174:20)
+    at TypeScriptParserMixin.parseMaybeAssign (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3755:26)
+    at callback (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:257:12)
+    at TypeScriptParserMixin.allowInAnd (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3194:12)
+    at TypeScriptParserMixin.parseMaybeAssignAllowIn (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:256:17)
+    at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3308:17)
+    at TypeScriptParserMixin.parseParenAndDistinguishExpression (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:1822:16)
+    at TypeScriptParserMixin.parseExprAtom (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:1170:21)
+    at TypeScriptParserMixin.parseExprSubscripts (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:742:23)
+    at TypeScriptParserMixin.parseUpdate (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:721:21)
+    at TypeScriptParserMixin.parseMaybeUnary (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:683:23)
+    at TypeScriptParserMixin.parseMaybeUnary (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3872:20)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:417:14)
+    at TypeScriptParserMixin.parseExprOps (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:429:23)
+    at TypeScriptParserMixin.parseMaybeConditional (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:384:23)
+    at TypeScriptParserMixin.parseMaybeAssign (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:301:21)
+    at TypeScriptParserMixin.parseMaybeAssign (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3743:22)
+    at TypeScriptParserMixin.parseExpressionBase (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:226:23)
+    at callback (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:217:39)
+    at TypeScriptParserMixin.allowInAnd (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3189:16)
+    at TypeScriptParserMixin.parseExpression (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:217:17)
+    at TypeScriptParserMixin.parseReturnStatement (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1115:28)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:543:21)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3219:20)
+    at TypeScriptParserMixin.parseStatementLike (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:482:17)
+    at TypeScriptParserMixin.parseStatementListItem (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:431:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1444:16)
+    at TypeScriptParserMixin.parseBlockBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1417:10)
+    at TypeScriptParserMixin.parseBlock (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1385:10)
+    at TypeScriptParserMixin.parseFunctionBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:2618:24)
+    at TypeScriptParserMixin.parseFunctionBodyAndFinish (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:2587:10)
+    at TypeScriptParserMixin.parseFunctionBodyAndFinish (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:2609:20)
+    at callback (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1695:12)
+    at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3168:14)
+    at TypeScriptParserMixin.parseFunction (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1693:10)
+    at TypeScriptParserMixin.parseFunctionStatement (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1080:17)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:525:21)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3219:20)
+    at TypeScriptParserMixin.parseStatementLike (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:482:17)
+    at TypeScriptParserMixin.parseStatementListItem (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:431:17)
+    at TypeScriptParserMixin.parseExportDeclaration (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:2635:17)
+[41m[37m ERR [39m[49msrc/ui/views/task-view.tsx Transformation error (Unexpected token, expected "," (101:12))
+SyntaxError: Unexpected token, expected "," (101:12)
+    at toParseError (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parse-error.ts:95:45)
+    at TypeScriptParserMixin.raise (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/tokenizer/index.ts:1504:19)
+    at TypeScriptParserMixin.unexpected (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/tokenizer/index.ts:1544:16)
+    at TypeScriptParserMixin.expect (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/util.ts:157:12)
+    at TypeScriptParserMixin.tsParseDelimitedListWorker (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:546:16)
+    at TypeScriptParserMixin.tsParseDelimitedList (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:499:14)
+    at TypeScriptParserMixin.tsParseBracketedList (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:575:27)
+    at TypeScriptParserMixin.tsParseTypeParameters (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:828:26)
+    at fn (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3757:31)
+    at TypeScriptParserMixin.tryParse (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/util.ts:174:20)
+    at TypeScriptParserMixin.parseMaybeAssign (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3755:26)
+    at callback (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:257:12)
+    at TypeScriptParserMixin.allowInAnd (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3194:12)
+    at TypeScriptParserMixin.parseMaybeAssignAllowIn (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:256:17)
+    at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3308:17)
+    at TypeScriptParserMixin.parseParenAndDistinguishExpression (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:1822:16)
+    at TypeScriptParserMixin.parseExprAtom (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:1170:21)
+    at TypeScriptParserMixin.parseExprSubscripts (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:742:23)
+    at TypeScriptParserMixin.parseUpdate (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:721:21)
+    at TypeScriptParserMixin.parseMaybeUnary (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:683:23)
+    at TypeScriptParserMixin.parseMaybeUnary (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3872:20)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:417:14)
+    at TypeScriptParserMixin.parseExprOps (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:429:23)
+    at TypeScriptParserMixin.parseMaybeConditional (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:384:23)
+    at TypeScriptParserMixin.parseMaybeAssign (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:301:21)
+    at TypeScriptParserMixin.parseMaybeAssign (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3743:22)
+    at TypeScriptParserMixin.parseExpressionBase (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:226:23)
+    at callback (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:217:39)
+    at TypeScriptParserMixin.allowInAnd (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3189:16)
+    at TypeScriptParserMixin.parseExpression (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:217:17)
+    at TypeScriptParserMixin.parseReturnStatement (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1115:28)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:543:21)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3219:20)
+    at TypeScriptParserMixin.parseStatementLike (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:482:17)
+    at TypeScriptParserMixin.parseStatementListItem (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:431:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1444:16)
+    at TypeScriptParserMixin.parseBlockBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1417:10)
+    at TypeScriptParserMixin.parseBlock (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1385:10)
+    at TypeScriptParserMixin.parseFunctionBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:2618:24)
+    at TypeScriptParserMixin.parseFunctionBodyAndFinish (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:2587:10)
+    at TypeScriptParserMixin.parseFunctionBodyAndFinish (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:2609:20)
+    at callback (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1695:12)
+    at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3168:14)
+    at TypeScriptParserMixin.parseFunction (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1693:10)
+    at TypeScriptParserMixin.parseFunctionStatement (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1080:17)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:525:21)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3219:20)
+    at TypeScriptParserMixin.parseStatementLike (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:482:17)
+    at TypeScriptParserMixin.parseModuleItem (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:419:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1443:16)
+__I18N_LOG__{"file":"src/ui/views/inline-view.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+[41m[37m ERR [39m[49msrc/ui/views/table-view.tsx Transformation error (Unexpected token, expected "," (22:44))
+SyntaxError: Unexpected token, expected "," (22:44)
+    at toParseError (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parse-error.ts:95:45)
+    at TypeScriptParserMixin.raise (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/tokenizer/index.ts:1504:19)
+    at TypeScriptParserMixin.unexpected (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/tokenizer/index.ts:1544:16)
+    at TypeScriptParserMixin.expect (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/util.ts:157:12)
+    at TypeScriptParserMixin.tsParseDelimitedListWorker (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:546:16)
+    at TypeScriptParserMixin.tsParseDelimitedList (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:499:14)
+    at TypeScriptParserMixin.tsParseBracketedList (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:575:27)
+    at TypeScriptParserMixin.tsParseTypeParameters (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:828:26)
+    at fn (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3757:31)
+    at TypeScriptParserMixin.tryParse (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/util.ts:174:20)
+    at TypeScriptParserMixin.parseMaybeAssign (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3755:26)
+    at callback (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:257:12)
+    at TypeScriptParserMixin.allowInAnd (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3194:12)
+    at TypeScriptParserMixin.parseMaybeAssignAllowIn (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:256:17)
+    at TypeScriptParserMixin.parseConditional (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:403:30)
+    at TypeScriptParserMixin.parseConditional (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3392:20)
+    at TypeScriptParserMixin.parseMaybeConditional (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:390:17)
+    at TypeScriptParserMixin.parseMaybeAssign (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:301:21)
+    at TypeScriptParserMixin.parseMaybeAssign (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3743:22)
+    at TypeScriptParserMixin.parseExpressionBase (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:226:23)
+    at callback (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:217:39)
+    at TypeScriptParserMixin.allowInAnd (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3189:16)
+    at TypeScriptParserMixin.parseExpression (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:217:17)
+    at TypeScriptParserMixin.parseReturnStatement (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1115:28)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:543:21)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3219:20)
+    at TypeScriptParserMixin.parseStatementLike (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:482:17)
+    at TypeScriptParserMixin.parseStatementListItem (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:431:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1444:16)
+    at TypeScriptParserMixin.parseBlockBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1417:10)
+    at TypeScriptParserMixin.parseBlock (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1385:10)
+    at TypeScriptParserMixin.parseFunctionBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:2618:24)
+    at TypeScriptParserMixin.parseFunctionBodyAndFinish (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:2587:10)
+    at TypeScriptParserMixin.parseFunctionBodyAndFinish (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:2609:20)
+    at callback (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1695:12)
+    at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/expression.ts:3168:14)
+    at TypeScriptParserMixin.parseFunction (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1693:10)
+    at TypeScriptParserMixin.parseFunctionStatement (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1080:17)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:525:21)
+    at TypeScriptParserMixin.parseStatementContent (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:3219:20)
+    at TypeScriptParserMixin.parseStatementLike (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:482:17)
+    at TypeScriptParserMixin.parseModuleItem (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:419:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1443:16)
+    at TypeScriptParserMixin.parseBlockBody (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:1417:10)
+    at TypeScriptParserMixin.parseProgram (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:229:10)
+    at TypeScriptParserMixin.parseTopLevel (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/statement.ts:203:25)
+    at TypeScriptParserMixin.parse (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/parser/index.ts:83:25)
+    at TypeScriptParserMixin.parse (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/plugins/typescript/index.ts:4333:20)
+    at Object.parse (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/node_modules/@babel/parser/src/index.ts:86:38)
+    at Object.parse (/opt/hostedtoolcache/node/18.20.8/x64/lib/node_modules/jscodeshift/parser/ts.js:21:22)
+__I18N_LOG__{"file":"src/ui/views/js-view.ts","stats":{"replaced":0,"lowRisk":0,"highRisk":0,"highRiskLocations":[]},"strings":[]}
+All done. 
+Results: 
+[31m5 errors
+[39m[33m64 unmodified
+[39m[33m0 skipped
+[39m[32m1 ok
+[39mTime elapsed: 2.603seconds 
